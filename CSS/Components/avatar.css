@@ -1,0 +1,11 @@
+.form-section {
+  padding: 60px 0;
+  background-color: var(--white);
+  margin-top: 40px;
+  border-radius: 8px;
+}
+
+.form-section .content-wrapper {
+  display: flex;
+  justify-content: center;
+}

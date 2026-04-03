@@ -1,0 +1,41 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap");
+@import url("Components/banner.css");
+@import url("Components/button.css");
+@import url("Components/card.css");
+@import url("Components/avatar.css");
+
+:root {
+  --primary-color: #8B6F47;
+  --dark-color: #5C4033;
+  --accent-color: #D4A574;
+  --bg-color: #FFF8F0;
+  --white: #FFFFFF;
+  --text-color: #8B6F47;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Lato', sans-serif;
+  font-size: 18px;
+  background-color:#D4A574 ;
+  color:#3E2723 ;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+.content-wrapper {
+  width: 800px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
